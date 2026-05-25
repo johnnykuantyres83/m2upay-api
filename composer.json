@@ -1,0 +1,13 @@
+{
+  "name": "gundam/m2upay-php",
+  "description": "Standalone Maybank2u Pay demo integration",
+  "type": "project",
+  "require": {
+    "php": ">=5.6"
+  },
+  "autoload": {
+    "psr-4": {
+      "M2UPay\\": "src/"
+    }
+  }
+}
